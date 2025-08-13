@@ -1,0 +1,26 @@
+.failure-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 20px;
+}
+
+.failure-img {
+  width: 200px;
+  max-width: 80%;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+
+.failure-wrap h2 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.failure-wrap p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  max-width: 400px;
+}
+
